@@ -1,0 +1,39 @@
+    body{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        background-color: aliceblue;
+        color: black;
+        margin:0;
+        padding:0;
+    
+    }
+    header{
+        background-color: rgba(195, 19, 201, 0.342);
+        color:rgb(0, 0, 0);
+        padding: 30px;
+        text-align:center;
+
+
+    }
+
+    header h1{
+        magin:0;
+        font-size:40px;
+
+    }
+    header p{
+        margin: 0;
+        font-size: 25px;
+    }
+
+    nav ul{
+        list-style:nome;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        background-color: rgb(116, 131, 214);
+        padding: 15px;
+        margin:0;
+        
+
+    }
+
